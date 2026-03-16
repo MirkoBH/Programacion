@@ -1,0 +1,6 @@
+{
+    Name,Age,Job
+    Spongebob,30,Cook
+    Patrick,37,unempployed
+    Sandy,27,Scientist
+}
