@@ -10,6 +10,14 @@
     margin: 2em;
 }
 
+#time{
+    display: block;
+    text-align: center;
+    font-size: 2em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #40658d;
+}
+
 .button{
     padding: 10px 20px;
     font-size: 1.5em;
